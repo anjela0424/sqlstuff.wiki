@@ -23,4 +23,3 @@ INSERT INTO mytable(sessionId,productListName,productSKU,hitNumber,action_type,p
 INSERT INTO mytable(sessionId,productListName,productSKU,hitNumber,action_type,product_add_to_cart) VALUES (200,'(not set)',494799,62,3,1);
 INSERT INTO mytable(sessionId,productListName,productSKU,hitNumber,action_type,product_add_to_cart) VALUES (200,'(not set)',494799,65,4,0);
 
-![](C:\Users\bernard.g.bugarin\Pictures\SS1.png)
